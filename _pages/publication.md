@@ -48,6 +48,16 @@ author_profile: true
 
 **Conference/Journal Papers**
 
+- **Do Defenses Against LLM Extraction Work Across Attacks? A Lifecycle Benchmark of Black-Box Model Extraction**
+  <br> **[ICLR 2027]** International Conference on Learning Representations (accepted)
+  <br> Shuze Liu, Kaixiang Zhao, Runyang Xu, Jingzhi Chen, Nathan Wu, **Yu Wang**, Yushun Dong
+  <br> [[Paper]](https://openreview.net/forum?id=onikA0KWkD)[[arXiv]](https://arxiv.org/abs/2610.00839)[[Code]](https://github.com/sliu11-byte/MEA-Bench)
+
+- **Co-adaptive Rule Routing and Constraining for Structured Knowledge Retrieval**
+  <br> **[ICLR 2027]** International Conference on Learning Representations (accepted)
+  <br> Zhisheng Qi, Haoyu Han, Jiaxi Li, Bing He, Huiyuan Chen, Franck Dernoncourt, Ryan A. Rossi, Mahantesh M. Halappanavar, Jin Lu, Yu Zhang, Tianming Liu, **Yu Wang**
+  <br> [[Paper]](https://openreview.net/forum?id=63b2JLGQOn)[[arXiv]](https://arxiv.org/abs/2610.14465)
+
 - **Benchmarking Multi-Modal Graph-Based Social Media Popularity Prediction**
   <br> **[NeurIPS 2026 E&D]** Conference on Neural Information Processing Systems, Evaluations & Datasets Track
   <br> Utkarsh Sahu, Zhisheng Qi, Li Zhu, Yizhao Yang, Jun Li, Ryan Rossi, **Yu Wang**

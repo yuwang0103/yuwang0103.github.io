@@ -35,6 +35,8 @@ News
 🐴 2026
 -----
 <ul>
+<li>[12] 📚 Our paper, <a href="https://openreview.net/forum?id=onikA0KWkD">Do Defenses Against LLM Extraction Work Across Attacks? A Lifecycle Benchmark of Black-Box Model Extraction</a>, has been accepted at ICLR 2027!</li>
+<li>[12] 📚 Our paper, <a href="https://openreview.net/forum?id=63b2JLGQOn">Co-adaptive Rule Routing and Constraining for Structured Knowledge Retrieval</a>, has been accepted at ICLR 2027. Congratulations to Zhisheng Qi and coauthors!</li>
 <li>[12] 🎉 Congratulations to my high-school mentee <a href="https://www.linkedin.com/in/ameliewei">Amelie Wei</a> on her admission to Stanford University's undergraduate program!</li>
 <li>[11] 🎉 My Ph.D. student Zhisheng Qi received an Honorable Mention at the <a href="https://www.siam.org/conferences-events/siam-conferences/sdm26/program/special-events/">SDM 2026 Doctoral Forum</a> for his presentation, “Toward Trustworthy Neural-Symbolic Agentic Intelligence: Reasoning and Action over Structured Knowledge.” Congratulations!</li>
 <li>[11] 💰 Received IAI seed grants for biomedicine research as PI and co-PI!</li>
