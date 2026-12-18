@@ -35,9 +35,9 @@ News
 🐴 2026
 -----
 <ul>
-<li>[12] 📚 Our paper, <a href="https://openreview.net/forum?id=onikA0KWkD">LLM Extraction Attack and Defense Benchmark</a>, has been accepted at ICLR 2027!</li>
+<li>[12] <span style="color:red"><b>🎉 Congratulations to my high-school mentee <a href="https://www.linkedin.com/in/ameliewei" style="color:inherit">Amelie Wei</a> on her admission to Stanford University's undergraduate program!</b></span></li>
+<li>[12] 📚 Our paper, <a href="https://openreview.net/forum?id=onikA0KWkD">LLM Extraction Attack/Defense</a>, has been accepted at ICLR 2027!</li>
 <li>[12] 📚 Our paper, <a href="https://openreview.net/forum?id=63b2JLGQOn">Co-evolved Rule Mining and Retrieving</a>, has been accepted at ICLR 2027. Congratulations to Zhisheng Qi and coauthors!</li>
-<li>[12] 🎉 Congratulations to my high-school mentee <a href="https://www.linkedin.com/in/ameliewei">Amelie Wei</a> on her admission to Stanford University's undergraduate program!</li>
 <li>[11] 🎉 My Ph.D. student Zhisheng Qi received an Honorable Mention at the <a href="https://www.siam.org/conferences-events/siam-conferences/sdm26/program/special-events/">SDM 2026 Doctoral Forum</a> for his presentation, “Toward Trustworthy Neural-Symbolic Agentic Intelligence: Reasoning and Action over Structured Knowledge.” Congratulations!</li>
 <li>[11] 💰 Received IAI seed grants for biomedicine research as PI and co-PI!</li>
 <li>[11] 💰 Received an RIP seed grant for Agentic AI in Education!</li>
